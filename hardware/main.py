@@ -1,4 +1,7 @@
 # === MODIFIED entrance.py ===
+import utils.http_session
+import utils.transport
+import utils.session
 import cv2
 from ultralytics import YOLO
 import pytesseract
